@@ -1,13 +1,13 @@
-# 🚀 NCL Launcher - Official Announcements
+# 🚀 Norix Launcher - Official Announcements
 
-Welcome to the official update hub for NCL. Stay tuned for the latest features, performance patches, and important community news.
+Welcome to the official update hub for Norix. Stay tuned for the latest features, performance patches, and important community news.
 
 ---
 
 ### 📢 Latest Update: v2.0.0 Release
 **Date:** December 5, 2026
 
-We are thrilled to announce the launch of **NCL v2.0.0**! This is our biggest update yet, packed with features designed to give you the ultimate Minecraft experience.
+We are thrilled to announce the launch of **Norix v2.0.0**! This is our biggest update yet, packed with features designed to give you the ultimate Minecraft experience.
 
 **What's New in v2.0.0:**
 *   🛡️ **100% Safe & Secure:** Complete security audit passed. No malware, no fake FPS counters.
@@ -26,4 +26,4 @@ We are thrilled to announce the launch of **NCL v2.0.0**! This is our biggest up
 
 ---
 
-*Thank you for being a part of the NCL family. Let's build and play together!* 💻🔥
+*Thank you for being a part of the Norix family. Let's build and play together!* 💻🔥
