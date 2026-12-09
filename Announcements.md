@@ -4,10 +4,10 @@ Welcome to the official update hub for Norix. Stay tuned for the latest features
 
 ---
 
-### 📢 Latest Update: v2.0.0 Release
-**Date:** December 5, 2026
+### 📢 Latest Update: v1.0.0 Release
+**Date:** December 9, 2026
 
-We are thrilled to announce the launch of **Norix v2.0.0**! This is our biggest update yet, packed with features designed to give you the ultimate Minecraft experience.
+We are thrilled to announce the launch of **Norix v1.0.0**! This is our biggest update yet, packed with features designed to give you the ultimate Minecraft experience.
 
 **What's New in v2.0.0:**
 *   🛡️ **100% Safe & Secure:** Complete security audit passed. No malware, no fake FPS counters.
