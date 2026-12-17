@@ -1,29 +1,38 @@
-# 🚀 Norix Launcher - Official Announcements
+# Norix Launcher v1.0.0 — Now Available
 
-Welcome to the official update hub for Norix. Stay tuned for the latest features, performance patches, and important community news.
-
----
-
-### 📢 Latest Update: v1.0.0 Release
-**Date:** December 9, 2026
-
-We are thrilled to announce the launch of **Norix v1.0.0**! This is our biggest update yet, packed with features designed to give you the ultimate Minecraft experience.
-
-**What's New in v2.0.0:**
-*   🛡️ **100% Safe & Secure:** Complete security audit passed. No malware, no fake FPS counters.
-*   🎨 **Custom Skins & Capes:** Full support for offline accounts with live 3D previews.
-*   ⚡ **Ultra-Fast Launch:** Real performance boosts with our built-in Game Boost and Windows Optimizer.
-*   🧩 **Instance Management:** Create, import, and export custom instances for different modpacks.
-*   🛠️ **Quick Mods:** Easy one-click installation for your favorite mods.
+Welcome to the official update hub for Norix. The launcher is now public, and this page is where all future fixes, features, and community news will be posted.
 
 ---
 
-### ⚠️ Important Notices
+## Quick Mods — Reliability Fixes
 
-*   **Account Security:** Never share your Microsoft credentials with anyone. Our launcher is designed to keep your data local and secure.
-*   **Need Help?** If you encounter any issues, bugs, or need support, please join our official Discord server and open a ticket or ask in the help channels.
-*   **Follow Us:** Make sure to join our Discord community to stay updated with real-time news and giveaways.
+- Mods, Resource Packs, and Shaders now load correctly on **Forge and NeoForge** instances, including Minecraft **1.20**.
+- **Fabric** instances continue to work as before.
+- Loading states and empty results are now more accurate, so you always know when the list is searching or genuinely has no matches.
 
----
+## Vanilla Instance Support Rules
 
-*Thank you for being a part of the Norix family. Let's build and play together!* 💻🔥
+- **Vanilla** instances now only show the **Resource Packs** tab in Quick Mods.
+- **Shaders** require Iris (Fabric, Quilt, Forge, NeoForge) or OptiFine, so the Shaders tab is hidden on Vanilla.
+- **Mods** require Fabric, Quilt, Forge, or NeoForge, so the Mods tab is hidden on Vanilla and OptiFine.
+- Installing a mod or shader into an unsupported instance is now blocked in both the interface and the launcher backend.
+
+## Downloads Panel
+
+Quick Mods now has a dedicated downloads panel next to the tabs:
+
+- Click the circular **download** button to see everything currently queued, downloading, or installed.
+- Active downloads show live progress, percentage, and downloaded / total size.
+- The button shows a spinning ring and an active download count while work is in progress.
+- Cancel individual downloads or use **Cancel all** to stop the entire queue.
+- The list stays available while the launcher is open and clears automatically when the launcher is closed.
+
+  If Windows shows a SmartScreen warning, choose **More info** and then **Run anyway** — the installer is safe and verified.
+
+## Community
+
+- Newsletter and website: [norix.shit.pub](https://norix.shit.pub/)
+- YouTube: [@Neoncorez](https://www.youtube.com/@Neoncorez)
+- Instagram: [@acralosticz](https://www.instagram.com/acralosticz)
+
+  Thank you for supporting Norix Launcher. More updates are on the way.
