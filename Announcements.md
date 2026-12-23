@@ -1,38 +1,34 @@
-# Norix Launcher v1.0.0 — Now Available
+# Norix Launcher - Official Announcements
 
-Welcome to the official update hub for Norix. The launcher is now public, and this page is where all future fixes, features, and community news will be posted.
+Welcome to the official update hub for Norix. Stay tuned for the latest features, performance patches, and community news.
 
 ---
 
-## Quick Mods — Reliability Fixes
+### 🎨 New Feature is coming : Cosmetic!
 
-- Mods, Resource Packs, and Shaders now load correctly on **Forge and NeoForge** instances, including Minecraft **1.20**.
-- **Fabric** instances continue to work as before.
-- Loading states and empty results are now more accurate, so you always know when the list is searching or genuinely has no matches.
+**Date:** December 23, 2026
 
-## Vanilla Instance Support Rules
+We are excited to introduce the **Cosmetic** — your one-stop gallery for free Minecraft skins and capes, built right into Norix Launcher.
 
-- **Vanilla** instances now only show the **Resource Packs** tab in Quick Mods.
-- **Shaders** require Iris (Fabric, Quilt, Forge, NeoForge) or OptiFine, so the Shaders tab is hidden on Vanilla.
-- **Mods** require Fabric, Quilt, Forge, or NeoForge, so the Mods tab is hidden on Vanilla and OptiFine.
-- Installing a mod or shader into an unsupported instance is now blocked in both the interface and the launcher backend.
+**What's New in Cosmetic**
 
-## Downloads Panel
+*   **Browse & Download Skins:** Explore a growing collection of community skins across categories like Aesthetic, Anime, PvP, and more.
+*   **Cape Collection:** Download and apply capes directly to your offline account.
+*   **Find Skins** you can download any minecraft player skin using player gamertag
+*   **Fine Capes** you can download any minecraft player cape using player gamertag
+*   **One-Click Apply:** Select a skin or cape, hit Apply, and see it live in-game — no manual file copying, no external websites.
+*   **3D Live Preview:** Rotate and inspect any skin before applying it to your account.
+*   **Works with Offline Accounts:** Cosmetic is fully optimized for cracked/offline accounts, so everyone can enjoy a custom look.
 
-Quick Mods now has a dedicated downloads panel next to the tabs:
+**How to Access:**
+Open the **Cosmetic** tab from the sidebar. Search by category or username, preview in 3D, and apply with one click.
 
-- Click the circular **download** button to see everything currently queued, downloading, or installed.
-- Active downloads show live progress, percentage, and downloaded / total size.
-- The button shows a spinning ring and an active download count while work is in progress.
-- Cancel individual downloads or use **Cancel all** to stop the entire queue.
-- The list stays available while the launcher is open and clears automatically when the launcher is closed.
+---
 
-  If Windows shows a SmartScreen warning, choose **More info** and then **Run anyway** — the installer is safe and verified.
+### ⚠️ Important Notices
+*   **Need Help?** Join our official Discord server and open a ticket or ask in the help channels.
+*   **Feedback:** Use the in-launcher Feedback / Report a Bug button — it reaches our team directly.
 
-## Community
+---
 
-- Newsletter and website: [norix.shit.pub](https://norix.shit.pub/)
-- YouTube: [@Neoncorez](https://www.youtube.com/@Neoncorez)
-- Instagram: [@acralosticz](https://www.instagram.com/acralosticz)
-
-  Thank you for supporting Norix Launcher. More updates are on the way.
+*Thank you for using Norix Launcher. Let's build and play together!* 💻🔥
